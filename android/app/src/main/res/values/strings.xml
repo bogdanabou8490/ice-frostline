@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ice Frostline</string>
+
+    <string name="brand_wordmark">FROSTLINE</string>
+    <string name="brand_tagline">ICE FISHING CATCHBOOK</string>
+    <string name="splash_status">CUTTING THE HOLE...</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_fish_again">FISH AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_drop_line">DROP LINE</string>
+    <string name="cta_tap_to_hook">TAP TO HOOK</string>
+    <string name="cta_move_hole">MOVE HOLE</string>
+    <string name="cta_save_trip">SAVE TRIP</string>
+    <string name="cta_drop_in">DROP IN</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_close">CLOSE</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_keep">KEEP</string>
+    <string name="cta_reset_book">RESET CATCHBOOK</string>
+
+    <string name="menu_trip_plan">TRIP PLAN</string>
+    <string name="menu_collection">COLLECTION</string>
+    <string name="menu_progress">PROGRESS</string>
+    <string name="menu_daily">DAILY MODE</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="menu_hint">READ THE WEATHER, PICK THE BAIT, TIME THE HOOK</string>
+    <string name="menu_trip_caption">%1$s · %2$s</string>
+    <string name="menu_journal_count">%1$d / %2$d ENTRIES</string>
+    <string name="menu_journal_empty">JOURNAL EMPTY</string>
+
+    <string name="game_cast_counter">CAST %1$d / %2$d</string>
+    <string name="game_chip_bait">BAIT · %1$s</string>
+    <string name="game_chip_spot">SPOT · %1$s</string>
+    <string name="game_chip_hot_hand">HOT HAND x%1$d</string>
+    <string name="game_hint">HOOK THE INSTANT THE NEEDLE CROSSES THE BLUE BAND</string>
+    <string name="game_idle_note">THE HOLE IS QUIET - LOWER YOUR LURE</string>
+    <string name="game_depth_tick">%1$d M</string>
+    <string name="game_hole_heat">HOLE %1$d%%</string>
+    <string name="game_perfect_hook">PERFECT HOOK</string>
+    <string name="game_daily_note">ONE HOLE ONLY IN DAILY MODE</string>
+
+    <string name="pause_title">PAUSED</string>
+    <string name="pause_body">THE HOLE IS WAITING AND THE LINE IS STILL.</string>
+
+    <string name="result_empty_title">THE ICE KEPT ITS SECRETS</string>
+    <string name="result_empty_body">NO FISH THIS TRIP</string>
+    <string name="result_new_entries">NEW IN THE CATCHBOOK</string>
+    <string name="result_badge_new">NEW</string>
+    <string name="outcome_trip_logged">TRIP LOGGED</string>
+    <string name="outcome_line_cold">LINE RUN COLD</string>
+    <string name="outcome_daylight_gone">DAYLIGHT GONE</string>
+    <string name="rank_line">%1$s TO %2$s · %3$d / %4$d XP</string>
+    <string name="rank_line_max">%1$s · %2$d XP</string>
+
+    <string name="trip_subtitle">READ THE BOARD BEFORE YOU DRILL</string>
+    <string name="trip_board">MORNING BOARD</string>
+    <string name="trip_pick_spot">PICK A SPOT</string>
+    <string name="trip_pick_bait">TIE ON A BAIT</string>
+    <string name="trip_spot_caption">%1$d M · DIFFICULTY %2$d</string>
+    <string name="trip_match_full">MATCH %1$d / 2 · THE BAND WIDENS</string>
+    <string name="trip_match_partial">MATCH %1$d / 2 · NARROW BAND</string>
+    <string name="trip_match_none">MATCH 0 / 2 · NARROW BAND</string>
+    <string name="trip_unsaved">UNSAVED CHANGES ON THIS BOARD</string>
+
+    <string name="collection_subtitle">FOUR SPECIES IN THREE TIERS</string>
+    <string name="collection_empty">THE CATCHBOOK IS BLANK - LAND YOUR FIRST FISH</string>
+    <string name="collection_locked_caption">NOT LANDED</string>
+    <string name="collection_times">LANDED %1$d TIMES</string>
+    <string name="locked_slot">LOCKED</string>
+
+    <string name="progress_subtitle">THE SEASON SO FAR</string>
+    <string name="progress_empty">NO TRIPS LOGGED YET - THE ICE IS WAITING</string>
+    <string name="progress_next_rank">NEXT %1$s AT %2$d XP</string>
+    <string name="progress_spots">PER SPOT</string>
+    <string name="progress_baits">BAIT HOOK RATE</string>
+    <string name="progress_spot_value">%1$d · %2$s</string>
+
+    <string name="daily_subtitle">ONE RUN EVERY DAY</string>
+    <string name="daily_conditions">ICE OF THE DAY</string>
+    <string name="daily_bait">BAIT %1$s</string>
+    <string name="daily_rules">%1$d CASTS · ONE RUN PER DAY · SAME ICE FOR EVERYONE</string>
+    <string name="daily_best_title">YOUR BEST TODAY</string>
+    <string name="daily_no_run">NO RUN TODAY</string>
+    <string name="daily_logged">TODAY RUN IS LOGGED - COME BACK TOMORROW</string>
+
+    <string name="settings_subtitle">TUNE THE TRIP</string>
+    <string name="settings_assist">STRIKE ASSIST</string>
+    <string name="settings_assist_body">WIDENS THE TARGET BAND BY FIVE PERCENT</string>
+    <string name="settings_motion">REDUCED MOTION</string>
+    <string name="settings_motion_body">STOPS AURORA DRIFT, SNOW AND LIGHT SHAFTS</string>
+    <string name="settings_units">WEIGHT UNITS</string>
+    <string name="settings_units_body">EVERY WEIGHT IN THE HUD, JOURNAL AND REPORT</string>
+    <string name="settings_reset">CATCHBOOK RESET</string>
+    <string name="settings_reset_body">CLEARS THE JOURNAL, XP, RANK AND LIFETIME STATS</string>
+    <string name="settings_reset_confirm">THIS CLEARS EVERY ENTRY AND ALL PROGRESS. SETTINGS ARE KEPT.</string>
+    <string name="settings_reset_done">CATCHBOOK CLEARED</string>
+    <string name="settings_footer">OFFLINE · NO TRACKING · LOCAL SAVE ONLY</string>
+    <string name="species_perch">RIBBON PERCH</string>
+    <string name="species_pike">FROSTJAW PIKE</string>
+    <string name="species_char">GLACIER CHAR</string>
+    <string name="species_burbot">MOONSCALE BURBOT</string>
+    <string name="blurb_perch">Holds over reed beds in shallow water and takes a small bright jig first.</string>
+    <string name="blurb_pike">Hunts the shelf edge and the channel drop, and favours a minnow spoon.</string>
+    <string name="blurb_char">Cruises cold mid water and rises for a fluttering lure on a clear day.</string>
+    <string name="blurb_burbot">Works the bottom after dark and takes a slow waxworm rig in any weather.</string>
+
+    <string name="tier_small">SMALL</string>
+    <string name="tier_keeper">KEEPER</string>
+    <string name="tier_trophy">TROPHY</string>
+
+    <string name="spot_reed">REED SHALLOWS</string>
+    <string name="spot_channel">DEEP CHANNEL</string>
+    <string name="spot_shelf">ICE SHELF DROP</string>
+
+    <string name="bait_glow">GLOW JIG</string>
+    <string name="bait_minnow">MINNOW SPOON</string>
+    <string name="bait_waxworm">WAXWORM RIG</string>
+    <string name="bait_flutter">DEEP FLUTTER</string>
+
+    <string name="temp_frostbite">FROSTBITE</string>
+    <string name="temp_crisp">CRISP</string>
+    <string name="temp_thaw">MILD THAW</string>
+    <string name="temp_read_frostbite">HARD FROST - FISH HOLD DEEP AND SLOW</string>
+    <string name="temp_read_crisp">CRISP AIR - A STEADY FEEDING WINDOW</string>
+    <string name="temp_read_thaw">MILD THAW - MELTWATER PULLS FISH SHALLOW</string>
+
+    <string name="pressure_rising">RISING</string>
+    <string name="pressure_steady">STEADY</string>
+    <string name="pressure_falling">FALLING</string>
+    <string name="pressure_read_rising">RISING PRESSURE - CLEAR WATER AND SHY BITES</string>
+    <string name="pressure_read_steady">STEADY PRESSURE - A CALM RELIABLE DAY</string>
+    <string name="pressure_read_falling">FALLING PRESSURE - PREDATORS ARE MOVING</string>
+
+    <string name="sky_clear">CLEAR</string>
+    <string name="sky_overcast">OVERCAST</string>
+    <string name="sky_snowfall">SNOWFALL</string>
+    <string name="sky_read_clear">CLEAR SKY - LIGHT REACHES THE DEEP WATER</string>
+    <string name="sky_read_overcast">OVERCAST - LOW LIGHT SUITS A BRIGHT LURE</string>
+    <string name="sky_read_snowfall">SNOWFALL - THE HOLE DARKENS AND BITES COME CLOSE</string>
+
+    <string name="rank_greenhorn">GREENHORN</string>
+    <string name="rank_ice_hand">ICE HAND</string>
+    <string name="rank_line_reader">LINE READER</string>
+    <string name="rank_master">FROSTLINE MASTER</string>
+
+    <string name="miss_line_slipped">LINE SLIPPED</string>
+    <string name="miss_too_early">JERKED TOO EARLY</string>
+    <string name="miss_lure_spat">THE LURE WAS SPAT</string>
+    <string name="miss_line_parted">LINE PARTED</string>
+
+    <string name="unit_kg">KG</string>
+    <string name="unit_lb">LB</string>
+    <string name="weight_kg">%1$s KG</string>
+    <string name="weight_lb">%1$s LB</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="value_xp">+%1$d</string>
+
+    <string name="stat_catches">CATCHES</string>
+    <string name="stat_best">BEST</string>
+    <string name="stat_perfect">PERFECT RATE</string>
+    <string name="stat_total_weight">TOTAL</string>
+    <string name="stat_perfect_hooks">PERFECT</string>
+    <string name="stat_xp">XP</string>
+    <string name="stat_trips">TRIPS</string>
+    <string name="stat_casts">CASTS</string>
+    <string name="stat_hook_rate">HOOK RATE</string>
+
+    <string name="cd_logo">FROSTLINE EMBLEM</string>
+    <string name="cd_pause">PAUSE</string>
+    <string name="cd_lure">ICE JIG LURE</string>
+    <string name="cd_back_home">HOME</string>
+    <string name="a11y_misses">%1$d OF %2$d MISSES USED</string>
+    <string name="a11y_slot_unlocked">UNLOCKED</string>
+    <string name="a11y_slot_locked">LOCKED</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+</resources>
